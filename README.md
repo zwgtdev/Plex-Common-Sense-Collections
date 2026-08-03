@@ -48,6 +48,12 @@ Common Sense Media is a third-party site. Keep the request delay conservative,
 respect its terms and robots policy, and do not use this project to bypass
 access controls or rate limits.
 
+## License and Disclaimer
+
+The code is released under the [MIT License](LICENSE). See
+[DISCLAIMER.md](DISCLAIMER.md) for third-party service, data accuracy, user
+responsibility, and liability information.
+
 ## Development
 
 ```text
